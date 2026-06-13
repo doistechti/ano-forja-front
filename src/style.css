@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: radial-gradient(circle at top, #2a1408 0%, #120904 45%, #090603 100%); color: #f5e6c8; }
+button { font-family: inherit; }
+.app { min-height: 100vh; }
+.header { position: sticky; top: 0; z-index: 10; background: rgba(18, 9, 4, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(245, 200, 66, 0.22); padding: 18px 16px 14px; }
+.brand { max-width: 800px; margin: 0 auto 14px; display: flex; align-items: center; gap: 12px; }
+.brandIcon { font-size: 32px; }
+h1 { font-size: 22px; margin: 0; color: #f5c842; letter-spacing: 1px; text-transform: uppercase; }
+.brand p { margin: 4px 0 0; color: #d4b896; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; }
+.breadcrumb { max-width: 800px; margin: 0 auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; color: #8b6914; }
+.breadcrumb button { border: 0; background: none; color: #f5c842; padding: 0; cursor: pointer; font-size: 13px; }
+.breadcrumb strong { color: #f5c842; font-size: 13px; }
+.progressBlock { max-width: 800px; margin: 10px auto 0; }
+.progressInfo { display: flex; justify-content: space-between; align-items: center; color: #d4b896; font-size: 12px; margin-bottom: 5px; }
+.progressInfo strong { color: #f5c842; }
+.progressBar, .miniBar { height: 6px; background: rgba(255,255,255,0.14); border-radius: 999px; overflow: hidden; }
+.progressBar div { height: 100%; background: linear-gradient(90deg, #f5c842, #e8941a); transition: width .35s ease; }
+.miniBar div { height: 100%; transition: width .35s ease; }
+.container { max-width: 800px; margin: 0 auto; padding: 28px 16px; }
+.intro { text-align: center; color: #d4b896; line-height: 1.7; margin-bottom: 28px; }
+.phaseCard, .weekCard { width: 100%; text-align: left; border: 1px solid color-mix(in srgb, var(--fase, #8b1a1a) 45%, transparent); background: linear-gradient(135deg, color-mix(in srgb, var(--fase, #8b1a1a) 18%, transparent), rgba(255,255,255,.03)); color: inherit; border-radius: 14px; padding: 20px; margin-bottom: 16px; cursor: pointer; }
+.phaseCard:hover, .weekCard:hover { transform: translateY(-1px); border-color: var(--fase, #f5c842); }
+.phaseTop { display: flex; align-items: flex-start; gap: 12px; }
+.phaseTop h2, .faseHero h2, .weekDetail h2 { margin: 0; color: #f5e6c8; font-size: 17px; }
+.phaseTop p, .faseHero p, .weekCard p, .weekDetail p { color: #d4b896; line-height: 1.55; }
+.phaseTop strong { margin-left: auto; color: #f5c842; }
+.phaseIcon { font-size: 24px; }
+.phaseCard em { display: block; margin: 8px 0 14px 36px; color: #c8b090; font-size: 14px; }
+.faseHero { border: 1px solid var(--fase); background: linear-gradient(135deg, color-mix(in srgb, var(--fase) 22%, transparent), rgba(255,255,255,.03)); border-radius: 16px; padding: 22px; margin-bottom: 22px; display: flex; gap: 14px; }
+.faseHero span { font-size: 34px; }
+.faseHero small, .weekCard small, .weekDetail small, .dayHeader small { color: #f5c842; letter-spacing: .6px; text-transform: uppercase; }
+.weekGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.weekCard { margin: 0; }
+.weekCard h3 { margin: 5px 0 8px; color: #f5e6c8; }
+.weekDetail { border-left: 5px solid var(--fase); background: rgba(255,255,255,.05); border-radius: 14px; padding: 22px; margin-bottom: 18px; }
+blockquote { margin: 14px 0; color: #f5c842; font-size: 18px; line-height: 1.5; }
+.daysList { display: grid; gap: 12px; }
+.dayCard { border: 1px solid rgba(245, 200, 66, .18); border-radius: 13px; overflow: hidden; background: rgba(255,255,255,.04); }
+.dayCard.done { border-color: rgba(85, 180, 120, .65); }
+.dayHeader { width: 100%; display: flex; align-items: center; gap: 12px; background: none; border: 0; color: #f5e6c8; text-align: left; padding: 16px; cursor: pointer; }
+.dayHeader span { font-size: 20px; }
+.dayHeader div { flex: 1; }
+.dayHeader strong { display: block; margin-top: 4px; font-size: 16px; }
+.dayBody { padding: 0 16px 16px 48px; color: #d4b896; line-height: 1.65; }
+.completeButton, .navigationButtons button { border: 1px solid #f5c842; background: linear-gradient(135deg, #8b1a1a, #5c2a00); color: #f5c842; border-radius: 10px; padding: 11px 14px; cursor: pointer; font-weight: bold; }
+.navigationButtons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.footer { text-align: center; padding: 28px 16px 42px; color: #8b6914; border-top: 1px solid rgba(139,105,20,.2); font-size: 13px; line-height: 1.7; }
+.footer span { color: #6b4e14; }
+@media (max-width: 540px) { h1 { font-size: 19px; } .header { position: static; } .container { padding: 22px 14px; } .phaseCard, .weekCard, .faseHero, .weekDetail { padding: 16px; } .dayBody { padding-left: 16px; } }
